@@ -1,1 +1,25 @@
 /*  your css code here. If applicable */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+#band {
+  list-style: none;
+  background: white;
+  width: 400px;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+#band li {
+  border-bottom: 1px solid #eee;
+  padding: 20px;
+  font-size: 18px;
+}
